@@ -1,0 +1,37 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.AromaLocal" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Colores principales -->
+        <item name="colorPrimary">@color/al_colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/al_colorPrimaryDark</item>
+        <item name="colorOnPrimary">@color/al_white</item>
+
+        <item name="colorSecondary">@color/al_colorAccent</item>
+        <item name="colorOnSecondary">@color/al_textPrimary</item>
+
+        <item name="android:statusBarColor">@color/al_colorPrimaryDark</item>
+
+        <!-- Fondo general -->
+        <item name="android:colorBackground">@color/al_background</item>
+        <item name="colorSurface">@color/al_surface</item>
+        <item name="colorOnSurface">@color/al_textPrimary</item>
+
+        <!-- Tipografía por defecto (luego metemos fuente custom) -->
+        <item name="android:textColorPrimary">@color/al_textPrimary</item>
+        <item name="android:textColorSecondary">@color/al_textSecondary</item>
+
+        <!-- Estilo por defecto de botones Material -->
+        <item name="materialButtonStyle">@style/AromaButton.Primary</item>
+
+
+    </style>
+    <style name="Theme.AromaLocal.Overlay.Transparent" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Activity sin fondo -->
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
+</resources>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/overlayRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/al_blur_overlay"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- BANNER INFERIOR -->
+    <LinearLayout
+        android:id="@+id/layoutBanner"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/bg_cart_banner"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:elevation="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Icono carrito -->
+        <ImageView
+            android:id="@+id/ivCartIcon"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_cart"
+            android:tint="@android:color/white" />
+
+        <!-- Texto "Producto añadido al carrito" -->
+        <TextView
+            android:id="@+id/tvMessage"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:text="Producto añadido al carrito"
+            android:textColor="@android:color/white"
+            android:textSize="13sp" />
+
+        <!-- Botón de texto "Ver carrito" -->
+        <TextView
+            android:id="@+id/tvSeeCart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ver carrito"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:textSize="13sp"
+            android:paddingStart="12dp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

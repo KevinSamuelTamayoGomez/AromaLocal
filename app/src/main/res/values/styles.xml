@@ -1,0 +1,44 @@
+<resources>
+
+    <!-- Estilo para títulos principales -->
+    <style name="AromaText.Title">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/al_textPrimary</item>
+    </style>
+
+    <!-- Estilo para subtítulos / textos secundarios -->
+    <style name="AromaText.Subtitle">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/al_textSecondary</item>
+    </style>
+
+    <!-- Estilo de botón principal AromaLocal -->
+    <style name="AromaButton.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="backgroundTint">@color/al_colorPrimary</item>
+        <item name="android:textColor">@color/al_white</item>
+        <item name="cornerRadius">24dp</item>
+    </style>
+
+    <style name="AromaText" parent="TextAppearance.AppCompat.Body1">
+        <item name="android:textColor">@color/al_textPrimary</item>
+    </style>
+
+    <style name="Theme_AromaLocal_Overlay" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+    <style name="Theme.AromaLocal.CartOverlay" parent="Theme.AromaLocal">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">false</item>
+    </style>
+
+
+
+</resources>

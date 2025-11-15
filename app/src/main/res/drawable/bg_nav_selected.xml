@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Fondo beige clarito como el Figma -->
+    <solid android:color="@color/al_beige_light" />
+    <!-- Bordes bien redondeados -->
+    <corners android:radius="18dp" />
+    <!-- Un poco de padding interno para que se vea como “pastilla” -->
+    <padding
+        android:left="12dp"
+        android:top="6dp"
+        android:right="12dp"
+        android:bottom="6dp" />
+</shape>

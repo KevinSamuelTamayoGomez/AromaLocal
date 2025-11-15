@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AromaLocal</string>
+
+    <!-- Textos que ya usaremos en el login -->
+    <string name="login_title">Bienvenido a AromaLocal</string>
+    <string name="login_subtitle">Descubre cafés de especialidad cerca de ti</string>
+    <string name="login_email">Correo electrónico</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_button">Iniciar sesión</string>
+</resources>

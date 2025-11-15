@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.AromaLocal" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/al_colorPrimaryLight</item>
+        <item name="colorPrimaryVariant">@color/al_colorPrimary</item>
+        <item name="colorOnPrimary">@color/al_white</item>
+
+        <item name="colorSecondary">@color/al_colorAccent</item>
+        <item name="colorOnSecondary">@color/al_textPrimary</item>
+
+        <item name="android:statusBarColor">@color/al_colorPrimary</item>
+
+        <item name="android:colorBackground">@color/al_textPrimary</item>
+        <item name="colorSurface">@color/al_colorPrimaryDark</item>
+        <item name="colorOnSurface">@color/al_white</item>
+
+        <item name="android:textColorPrimary">@color/al_white</item>
+        <item name="android:textColorSecondary">@color/al_colorPrimaryLight</item>
+
+        <item name="materialButtonStyle">@style/AromaButton.Primary</item>
+    </style>
+
+</resources>

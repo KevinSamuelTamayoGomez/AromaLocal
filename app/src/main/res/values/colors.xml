@@ -1,0 +1,27 @@
+<resources>
+    <color name="al_colorPrimary">#603C20</color>
+    <color name="al_colorPrimaryDark">#603C1F</color>
+    <color name="al_colorAccent">#623E22</color>
+    <color name="al_colorPrimaryLight">#E9E2DA</color>
+    <color name="al_background">#F1EBE1</color>
+    <color name="al_surface">#F1EAE0</color>
+    <color name="al_surface_elevated">#E9E2DA</color>
+    <color name="al_textPrimary">#603C20</color>
+    <color name="al_textSecondary">#000000</color>
+    <color name="al_textOnPrimary">#F8F6F4</color>
+    <color name="al_white">#FFFFFF</color>
+    <color name="al_white_soft1">#F8F6F4</color>
+    <color name="al_white_soft2">#F1EAE0</color>
+    <color name="al_white_soft3">#F1EBE1</color>
+    <color name="al_brown_main">#623E22</color>
+    <color name="al_background_light">#E9E2DA</color>
+    <color name="al_beige_light">#D8D1C8</color>
+    <color name="al_gray_text">#938D87</color>
+    <color name="al_brown_dark">#432D1B</color>
+    <color name="al_brown_medium">#7C5534</color>
+    <color name="al_hint">#F1EBE1</color>
+    <color name="black">#000000</color>
+    <color name="al_overlay_dim">#4D000000</color>
+    <color name="al_blur_overlay">#4D000000</color>
+
+</resources>

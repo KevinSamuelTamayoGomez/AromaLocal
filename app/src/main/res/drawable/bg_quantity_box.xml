@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Fondo blanco / beige muy claro -->
+    <solid android:color="@color/al_background_light" />
+
+    <!-- Esquinas súper redondeadas (pill) -->
+    <corners android:radius="999dp" />
+
+    <!-- Borde suave -->
+    <stroke
+        android:width="1dp"
+        android:color="@color/al_beige_light" />
+</shape>
